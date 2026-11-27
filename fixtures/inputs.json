@@ -1,0 +1,114 @@
+{
+  "lots": [
+    {
+      "lot": "C1",
+      "supplier": "A",
+      "route_day": "R7/28",
+      "risk": "high",
+      "scoops": 2,
+      "category": "veg",
+      "coastal": true,
+      "available_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "lot": "C2",
+      "supplier": "B",
+      "route_day": "R7/28",
+      "risk": "high",
+      "scoops": 2,
+      "category": "veg",
+      "coastal": false,
+      "available_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "lot": "C3",
+      "supplier": "B",
+      "route_day": "R9/28",
+      "risk": "high",
+      "scoops": 1,
+      "category": "veg",
+      "coastal": false,
+      "available_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "lot": "C4",
+      "supplier": "C",
+      "route_day": "R8/28",
+      "risk": "high",
+      "scoops": 2,
+      "category": "veg",
+      "coastal": true,
+      "available_slots": [
+        2,
+        4
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "lab": "L1",
+      "accepts": [
+        "veg"
+      ],
+      "windows": [
+        1,
+        4
+      ]
+    },
+    {
+      "lab": "L2",
+      "accepts": [
+        "veg"
+      ],
+      "windows": [
+        3,
+        7
+      ]
+    }
+  ],
+  "dispatch": [
+    {
+      "lot": "C1",
+      "lab": "L1",
+      "state": "accepted"
+    },
+    {
+      "lot": "C1",
+      "lab": "L2",
+      "state": "received"
+    },
+    {
+      "lot": "C4",
+      "lab": "L2",
+      "state": "uncertain"
+    }
+  ],
+  "updates": [
+    {
+      "lot": "C4",
+      "event": "seal_refused",
+      "lab": "L2"
+    },
+    {
+      "lot": "C3",
+      "event": "available_verified",
+      "scoops": 2
+    }
+  ],
+  "constraint_revisions": [
+    {
+      "id": "rain-rev2",
+      "text": "require rain disjoint by route_day",
+      "scope": "across_labs_except_duplicates"
+    }
+  ]
+}

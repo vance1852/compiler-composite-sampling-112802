@@ -1,0 +1,7 @@
+group rain = lot where risk == "high"
+require rain cover 2 distinct supplier
+require rain disjoint by route_day
+require rain duplicates 2 distinct laboratory
+limit field-team total 5 scoop
+prefer 1 rain cover coastal
+prefer 2 keep previous assignment
