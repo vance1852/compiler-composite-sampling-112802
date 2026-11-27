@@ -110,5 +110,20 @@
       "text": "require rain disjoint by route_day",
       "scope": "across_labs_except_duplicates"
     }
-  ]
+  ],
+  "depot_catalogs": {
+    "D1": {
+      "rain": [
+        "C1",
+        "C3",
+        "C4"
+      ]
+    },
+    "D2": {
+      "rain": [
+        "C2",
+        "C4"
+      ]
+    }
+  }
 }

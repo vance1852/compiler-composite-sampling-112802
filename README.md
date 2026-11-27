@@ -9,3 +9,5 @@ group 生成局部候选域；require 与 limit 为强制约束，prefer 是按�
 ## 检查输入
 
 使用 Python 3.11 或更新版本，仅需标准库。运行 `python3 -m unittest -v` 核验实际目录及资料。运行 `python3 fixture_tool.py inspect` 查看源文件行数和输入项，`python3 fixture_tool.py show` 可原样显示源码。--fixtures 参数接受另一份同结构的交接目录。数字、字符、缩进及换行均保留为交接时记录的内容。
+
+片段形参在引用处绑定，站点 :: 组名用于显式区分本地候选组。depot_catalogs 记录各站提交的组。

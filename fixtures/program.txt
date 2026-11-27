@@ -5,3 +5,6 @@ require rain duplicates 2 distinct laboratory
 limit field-team total 5 scoop
 prefer 1 rain cover coastal
 prefer 2 keep previous assignment
+fragment duplicate_check(G) { require G duplicates 2 distinct laboratory }
+use duplicate_check(D1::rain)
+use duplicate_check(D2::rain)
